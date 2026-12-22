@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua - Joshua the Liger</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(180deg, #bfe9ff, #e8f8ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        #card {
+            width: 90%;
+            max-width: 700px;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #3b802a;
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 600px;
+            height: 600px;
+            max-width: 100%;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1em;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        button {
+            background: #2f7a46;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.1em;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        button:hover {
+            background: #246238;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div id="card">
+
+    <h1>Vinyo</h1>
+
+    <img src="images/Vinyo.WEBP" alt="Joshua the Liger">
+
+    <p>
+        Vinyo is a cheerful and easygoing leaf-tailed gecko with a fun-loving personality and a talent for making others laugh. He enjoys joking around, staying optimistic, and finding creative solutions to problems, even when things don't go according to plan. Although he can sometimes be a little clumsy or absent-minded, his positive attitude helps keep everyone's spirits up during difficult moments. He also has a unique appearance that makes him stand out, but he embraces what makes him different.
+    </p>
+
+    <button onclick="window.location.href='index.html'">
+        🏠 Home
+    </button>
+
+    <br><br>
+
+    <button onclick="window.location.href='kindleimg.html'">
+        Next Character ➜
+    </button>
+
+</div>
+
+<script>
+    let chapter = localStorage.getItem("chapter");
+    if (chapter < 2 || chapter === null) {
+        document.body.innerHTML = `
+          <h1>🔒 Character Locked</h1>
+
+                         <p>
+                             It doesn't look like you have discovered this character yet.
+                         </p>
+
+                         <p>
+                             Continue reading the story to unlock more characters!
+                         </p>
+
+                         <button onclick="window.location.href='index.html'">
+                             ⬅ Back to Home
+                         </button>
+
+                     </div>
+                 `;
+             }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua - Joshua the Liger</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(180deg, #bfe9ff, #e8f8ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        #card {
+            width: 90%;
+            max-width: 700px;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #d95;
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 600px;
+            height: 600px;
+            max-width: 100%;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1em;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        button {
+            background: #2f7a46;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.1em;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        button:hover {
+            background: #246238;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div id="card">
+
+    <h1>Joshua</h1>
+
+    <img src="images/Joshua.WEBP" alt="Joshua the Liger">
+
+    <p>
+        Joshua is a young liger who suddenly finds himself in a mysterious and unfamiliar world with no idea how he got there. Kind-hearted, curious, and determined, he faces each new challenge with courage, even when he feels confused or afraid. Joshua enjoys exploring, asking questions, and helping others whenever he can. He also has a playful sense of humor, often making lighthearted comments that help his friends smile during difficult moments.
+    </p>
+
+    <button onclick="window.location.href='index.html'">
+        🏠 Home
+    </button>
+
+    <br><br>
+
+    <button onclick="window.location.href='rosalynimg.html'">
+        Next Character ➜
+    </button>
+
+</div>
+
+<script>
+    let chapter = localStorage.getItem("chapter");
+     if (chapter < 1 || chapter === null) {
+    Document.body.innerHTML = `
+                <div id="locked">
+
+                    <h1>🔒 Character Locked</h1>
+
+                    <p>
+                        It doesn't look like you have discovered this character yet.
+                    </p>
+
+                    <p>
+                        Continue reading the story to unlock more characters!
+                    </p>
+
+                    <button onclick="window.location.href='index.html'">
+                        ⬅ Back to Home
+                    </button>
+
+                </div>
+            `;
+        }
+</script>
+
+</body>
+</html>
